@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>隐私政策 - 离家检查</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+            background-color: #f5f5f5;
+        }
+        @media (max-width: 768px) {
+            body {
+                padding: 12px;
+            }
+        }
+        .container {
+            background-color: white;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 16px;
+            }
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 24px;
+            font-size: 24px;
+        }
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 20px;
+                margin-bottom: 20px;
+            }
+        }
+        h2 {
+            color: #555;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+            font-size: 18px;
+        }
+        @media (max-width: 768px) {
+            h2 {
+                font-size: 16px;
+                margin-top: 20px;
+                margin-bottom: 12px;
+            }
+        }
+        h3 {
+            color: #666;
+            margin-top: 16px;
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+        @media (max-width: 768px) {
+            h3 {
+                font-size: 14px;
+                margin-top: 12px;
+                margin-bottom: 8px;
+            }
+        }
+        p {
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+        @media (max-width: 768px) {
+            p {
+                font-size: 14px;
+                margin-bottom: 10px;
+            }
+        }
+        ul {
+            margin-bottom: 12px;
+            padding-left: 20px;
+        }
+        @media (max-width: 768px) {
+            ul {
+                padding-left: 16px;
+            }
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+        @media (max-width: 768px) {
+            li {
+                font-size: 14px;
+                margin-bottom: 6px;
+            }
+        }
+        .language-selector {
+            text-align: center;
+            margin-bottom: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+        .language-selector button {
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        @media (max-width: 768px) {
+            .language-selector button {
+                padding: 5px 10px;
+                font-size: 12px;
+            }
+        }
+        .language-selector button:hover {
+            background-color: #e0e0e0;
+        }
+        .language-selector button.active {
+            background-color: #007aff;
+            color: white;
+            border-color: #007aff;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        @media (max-width: 768px) {
+            .section {
+                margin-bottom: 16px;
+            }
+        }
+        .footer {
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid #eee;
+            font-size: 13px;
+            color: #666;
+            text-align: center;
+        }
+        @media (max-width: 768px) {
+            .footer {
+                margin-top: 24px;
+                padding-top: 12px;
+                font-size: 12px;
+            }
+        }
+        strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="language-selector">
+            <button onclick="switchLanguage('zh-CN')" class="active">简体中文</button>
+            <button onclick="switchLanguage('zh-TW')">繁體中文</button>
+            <button onclick="switchLanguage('en')">English</button>
+            <button onclick="switchLanguage('ja')">日本語</button>
+            <button onclick="switchLanguage('ko')">한국어</button>
+        </div>
+        
+        <div id="zh-CN" class="content">
+            <h1>隐私协议</h1>
+            
+            <div class="section">
+                <p>本隐私协议（以下简称“本协议”）由离家检查（以下简称“我们”）制定，旨在规范我们对用户（以下简称“您”）个人信息的收集、存储、使用、披露及保护等行为，保障您的个人信息安全及合法权益。本协议适用于所有使用我们产品或服务的用户，覆盖中国大陆、中国香港、中国澳门、中国台湾地区，以及欧洲联盟（EU）、欧洲经济区（EEA）、美国、日本、韩国等国家和地区，严格遵循各地区相关隐私保护法律法规，包括但不限于：</p>
+                
+                <ul>
+                    <li>中国大陆：《中华人民共和国个人信息保护法》《中华人民共和国网络安全法》《中华人民共和国数据安全法》；</li>
+                    <li>中国香港：《个人资料（私隐）条例》（PDPO）；</li>
+                    <li>中国台湾：《个人资料保护法》（PDPA）；</li>
+                    <li>中国澳门：《个人资料保护法》；</li>
+                    <li>欧美地区：欧盟《通用数据保护条例》（GDPR）、美国《加州消费者隐私法案》（CCPA/CPRA）、《儿童在线隐私保护法》（COPPA）；</li>
+                    <li>日本：《个人信息保护法》；</li>
+                    <li>韩国：《个人信息保护法》（KCPA）。</li>
+                </ul>
+                
+                <p>您下载、安装、注册、使用我们的产品或服务，即视为您已充分阅读、理解并同意本协议全部条款，包括我们对个人信息的收集、存储、使用、披露等相关约定。若您不同意本协议，请勿使用我们的产品或服务。</p>
+            </div>
+            
+            <div class="section">
+                <h2>一、适用范围</h2>
+                <p>本协议适用于我们提供的所有产品及服务，包括但不限于App、网站、小程序、客户端等，涵盖您使用相关产品及服务过程中产生的所有个人信息及使用行为。无论您身处哪个地区，使用我们的产品或服务，均受本协议约束，同时我们将根据您所在地区的法律法规，对个人信息保护做出额外合规安排。</p>
+            </div>
+            
+            <div class="section">
+                <h2>二、个人信息的收集与使用</h2>
+                
+                <h3>（一）收集原则</h3>
+                <p>我们遵循“合法、正当、必要、诚信”的原则，因本App为纯本地工具类清单应用，核心功能无需收集任何用户个人信息，故不收集、不存储、不传输任何您的个人信息及设备信息，仅在您本地设备存储您主动生成的数据（如拍摄的照片、创建的清单）。</p>
+                
+                <h3>（二）收集范围</h3>
+                <p>本App为纯本地应用，不收集任何用户个人信息及设备信息，仅在您的本地设备存储您主动操作生成的数据，具体与功能相关的本地存储内容如下（均不上传至任何云端服务器）：</p>
+                <ol>
+                    <li>拍照留证相关数据：您通过本App拍照功能拍摄的照片，仅用于您个人出行前核对事项（如水电开关状态）留证，拍摄过程不联网，照片仅存储在您的本地设备，不上传、不分享；</li>
+                    <li>清单及通知相关数据：您创建的出行检查清单、设置的定时提醒参数，仅用于本地通知提醒及清单核对，不涉及任何信息收集与传输；</li>
+                    <li>本地存储数据：上述所有数据（照片、清单、提醒参数）均仅存储在您的个人移动设备本地，完全由您自主控制，我们无法访问、获取或传输该等数据。</li>
+                </ol>
+                
+                <h3>（三）使用目的</h3>
+                <p>因本App不收集任何用户个人信息，仅在您本地设备存储您主动生成的数据，故不存在“个人信息使用”的情形，您本地存储的数据仅用于您自身使用本App的三个核心功能：</p>
+                <ol>
+                    <li>拍照留证功能：您拍摄的照片用于您出行后核对确认出行前事项（如水电是否关闭），仅您可在本地查看、修改、删除；</li>
+                    <li>通知提醒功能：您设置的定时提醒参数，用于本App在本地向您推送检查清单提醒，不涉及任何信息传输；</li>
+                    <li>本地存储功能：用于安全存储您的照片、清单及提醒参数，保障您下次使用App时可正常查看，数据仅保存在您的本地设备；</li>
+                    <li>保障产品及服务安全：仅针对本地数据进行安全防护，防范本地数据丢失、篡改风险，保护您的本地数据安全；</li>
+                    <li>遵守各地区法律法规及监管要求，不涉及任何个人信息收集、传输，故无需履行信息披露等相关义务。</li>
+                </ol>
+            </div>
+            
+            <div class="section">
+                <h2>三、个人信息的存储与安全</h2>
+                
+                <h3>（一）存储地点</h3>
+                <p>本App为纯本地应用，所有数据（照片、清单、提醒参数）均仅存储在您的个人移动设备本地，不上传至任何云端服务器，不进行任何跨设备、跨地区的数据传输，具体存储说明如下：</p>
+                <ul>
+                    <li>所有地区用户的相关数据（照片、清单、提醒参数），均仅存储在您本人的移动设备本地，不存储在任何第三方服务器或我们的服务器，不进行任何跨境数据传输；</li>
+                    <li>数据存储完全遵循各地区隐私法规要求，仅由您自主控制，您可随时通过App操作删除本地数据，无需经过我们审核。</li>
+                </ul>
+                
+                <h3>（二）存储期限</h3>
+                <p>我们将按照“最小必要期限”存储您的个人信息，仅保留为实现使用目的所必需的最短时间。当个人信息不再需要时，我们将采取合理措施（如删除、匿名化处理）彻底清除您的个人信息，或使其无法被识别。若法律法规对存储期限有明确要求，我们将严格按照法规要求执行。</p>
+                
+                <h3>（三）安全保障</h3>
+                <p>我们已采取符合各地区法规要求的本地安全保护措施，保障您存储在本地设备的数据安全，防范本地数据泄露、篡改、丢失等风险：</p>
+                <ol>
+                    <li>技术保障：采用设备系统自带的加密技术，保护您本地存储的照片、清单等数据安全，防止数据被非法访问；</li>
+                    <li>管理保障：我们不获取、不访问您的任何本地数据，无任何员工可接触到您的本地数据，不设置任何数据访问权限；</li>
+                    <li>应急处置：若您的本地数据因设备故障、误操作等原因丢失，我们可提供操作指引帮助您尝试恢复（不涉及数据获取），若发生本地数据被非法篡改，我们将提供技术建议协助您处理。</li>
+                </ol>
+                <p>请注意，本App不进行任何网络数据传输，所有数据均仅存储在您的本地设备，数据安全主要依赖于您的设备安全。请您妥善保管自己的设备，设置设备锁屏密码等安全保护措施，避免因设备丢失、被盗等自身操作不当导致本地数据泄露。</p>
+            </div>
+            
+            <div class="section">
+                <h2>四、个人信息的披露与共享</h2>
+                <p>因本App为纯本地应用，不收集、不存储、不传输任何用户个人信息，也不获取您的任何本地数据，故不存在向任何第三方披露、共享个人信息或本地数据的情形，具体说明如下：</p>
+                <ol>
+                    <li>我们不与任何第三方服务提供商合作，不使用任何第三方SDK，故不存在与第三方共享数据的情况；</li>
+                    <li>遵守法律法规及监管要求时，因我们不持有任何您的个人信息及本地数据，故无需向执法机关、司法机关披露任何相关信息；</li>
+                    <li>紧急情况下，因我们无法访问您的本地数据，故无法通过披露数据的方式保护相关权益，您可自行通过设备操作保护本地数据安全；</li>
+                    <li>您主动向第三方披露自己的本地数据（如将照片分享给他人），相关责任由您自行承担，与我们无关；</li>
+                    <li>因我们不收集任何可识别个人的信息，故不存在匿名化处理信息的相关操作。</li>
+                </ol>
+                <p>对于欧盟、EEA地区用户，我们严格按照GDPR要求，不收集、不传输任何个人信息，不与任何第三方共享数据，完全符合GDPR相关合规要求。</p>
+            </div>
+            
+            <div class="section">
+                <h2>五、用户的权利</h2>
+                <p>根据各地区隐私法规要求，结合本App纯本地、不收集任何信息的特点，您享有以下与本地数据相关的权利，我们将为您提供便捷的权利行使途径：</p>
+                <ol>
+                    <li>访问权：您有权随时通过本App访问您存储在本地的所有数据（照片、清单），自由查看相关内容；</li>
+                    <li>更正权：若您发现本地清单内容有误、照片需替换，有权通过App操作直接更正、替换相关数据；</li>
+                    <li>删除权：您有权随时通过App操作，删除本地存储的照片、清单及提醒参数，删除后数据将在您的设备中彻底清除，我们无法恢复；</li>
+                    <li>撤回同意权：您有权随时撤回对本App使用拍照、本地存储、通知功能的授权，撤回授权后，App将无法使用相关功能，但不影响您已存储的本地数据；</li>
+                    <li>数据可携带权：根据相关法规要求（如GDPR），您有权通过设备自带功能，导出本App存储在本地的相关数据（照片、清单），我们不干预、不限制该操作；</li>
+                    <li>反对权：因本App不收集任何信息、不推送任何营销内容，故无需您行使反对权；</li>
+                    <li>投诉举报权：若您认为我们的服务违反本协议或相关法规，有权向我们投诉，或向所在地区的隐私监管机构举报。</li>
+                </ol>
+                <p>您可通过以下方式行使上述权利，我们将在收到您的申请后，按照各地区法规要求的时限，及时处理并回复您：客服邮箱：fz_young@163.com。</p>
+            </div>
+            
+            <div class="section">
+                <h2>六、第三方相关说明</h2>
+                <p>本App为纯本地应用，不包含任何第三方提供的链接、插件、SDK等，不与任何第三方合作，不跳转至第三方服务页面，故不存在第三方个人信息处理行为。</p>
+            </div>
+            
+            <div class="section">
+                <h2>七、协议的变更与更新</h2>
+                <p>我们可能会根据App功能更新、业务调整或各地区隐私法规变化，不定期更新本协议。更新后的协议将通过App内弹窗方式通知您，您可随时在App内查看最新版本的协议。</p>
+                <p>若您继续使用我们的产品或服务，即视为您同意变更后的协议；若您不同意变更后的协议，应立即停止使用我们的产品或服务，并注销您的账号，我们将按照本协议约定处理您的个人信息。</p>
+            </div>
+            
+            <div class="section">
+                <h2>八、未成年人保护</h2>
+                <p>我们高度重视未成年人的个人信息保护，严格遵守各地区关于未成年人个人信息保护的法律法规（如COPPA、GDPR中关于儿童信息的保护要求）。</p>
+                <p>若您是未成年人（中国大陆：未满18周岁；欧盟：未满16周岁；其他地区根据当地法规界定），应在监护人的陪同下使用我们的产品或服务，监护人应仔细阅读本协议，同意后再允许未成年人使用。本App不收集任何未成年人的个人信息，未成年人使用时拍摄的照片、创建的清单均仅存储在本地设备，监护人可协助未成年人管理本地数据，若发现相关数据需删除，可通过App操作直接删除。</p>
+            </div>
+            
+            <div class="section">
+                <h2>九、法律适用与争议解决</h2>
+                
+                <h3>（一）法律适用</h3>
+                <p>本协议的订立、履行、解释及争议解决，适用您所在地区的隐私保护法律法规。若您所在地区的法律法规与本协议条款存在冲突，以该地区的法律法规为准；若本协议条款未涵盖该地区法律法规的要求，按照该地区法律法规执行。</p>
+                
+                <h3>（二）争议解决</h3>
+                <p>若您与我们就本协议的履行、个人信息保护等事项发生争议，应首先通过友好协商解决；协商不成的，您可向您所在地区的有管辖权的法院提起诉讼，或向当地隐私监管机构投诉。</p>
+            </div>
+            
+            <div class="section">
+                <h2>十、联系方式</h2>
+                <p>若您对本协议有任何疑问、投诉、建议，或需要行使本地数据相关权利，可通过以下方式联系我们：</p>
+                <p>- 客服邮箱：fz_young@163.com</p>
+                <p>我们将在收到您的消息后，及时进行处理并回复您。</p>
+            </div>
+            
+            <div class="section">
+                <h2>十一、其他</h2>
+                <p>本协议自您同意之日起生效，有效期至您停止使用我们的产品或服务且我们删除您的个人信息之日止。</p>
+                <p>若本协议中的任何条款被认定为无效或不可执行，不影响其他条款的效力，其他条款仍应继续履行。</p>
+                <p>离家检查</p>
+                <p>更新日期：2026-03-02 15:10:10</p>
+            </div>
+        </div>
+        
+        <div id="zh-TW" class="content" style="display: none;">
+            <h1>隱私協議</h1>
+            
+            <div class="section">
+                <p>本隱私協議（以下簡稱「本協議」）由離家檢查（以下簡稱「我們」）制定，旨在規範我們對用戶（以下簡稱「您」）個人資訊的收集、儲存、使用、披露及保護等行為，保障您的個人資訊安全及合法權益。本協議適用於所有使用我們產品或服務的用戶，覆蓋中國大陸、中國香港、中國澳門、中國台灣地區，以及歐洲聯盟（EU）、歐洲經濟區（EEA）、美國、日本、韓國等國家和地區，嚴格遵循各地區相關隱私保護法律法規，包括但不限於：</p>
+                
+                <ul>
+                    <li>中國大陸：《中華人民共和國個人資訊保護法》《中華人民共和國網路安全法》《中華人民共和國數據安全法》；</li>
+                    <li>中國香港：《個人資料（私隱）條例》（PDPO）；</li>
+                    <li>中國台灣：《個人資料保護法》（PDPA）；</li>
+                    <li>中國澳門：《個人資料保護法》；</li>
+                    <li>歐美地區：歐盟《通用數據保護條例》（GDPR）、美國《加州消費者隱私法案》（CCPA/CPRA）、《兒童線上隱私保護法》（COPPA）；</li>
+                    <li>日本：《個人資訊保護法》；</li>
+                    <li>韓國：《個人資訊保護法》（KCPA）。</li>
+                </ul>
+                
+                <p>您下載、安裝、註冊、使用我們的產品或服務，即視為您已充分閱讀、理解並同意本協議全部條款，包括我們對個人資訊的收集、儲存、使用、披露等相關約定。若您不同意本協議，請勿使用我們的產品或服務。</p>
+            </div>
+            
+            <div class="section">
+                <h2>一、適用範圍</h2>
+                <p>本協議適用於我們提供的所有產品及服務，包括但不限於App、網站、小程序、客戶端等，涵蓋您使用相關產品及服務過程中產生的所有個人資訊及使用行為。無論您身處哪個地區，使用我們的產品或服務，均受本協議約束，同時我們將根據您所在地區的法律法規，對個人資訊保護做出額外合規安排。</p>
+            </div>
+            
+            <div class="section">
+                <h2>二、個人資訊的收集與使用</h2>
+                
+                <h3>（一）收集原則</h3>
+                <p>我們遵循「合法、正當、必要、誠信」的原則，因本App為純本地工具類清單應用，核心功能無需收集任何用戶個人資訊，故不收集、不儲存、不傳輸任何您的個人資訊及設備資訊，僅在您本地設備儲存您主動生成的數據（如拍攝的照片、創建的清單）。</p>
+                
+                <h3>（二）收集範圍</h3>
+                <p>本App為純本地應用，不收集任何用戶個人資訊及設備資訊，僅在您的本地設備儲存您主動操作生成的數據，具體與功能相關的本地儲存內容如下（均不上傳至任何雲端伺服器）：</p>
+                <ol>
+                    <li>拍照留證相關數據：您通過本App拍照功能拍攝的照片，僅用於您個人出行前核對事項（如水電開關狀態）留證，拍攝過程不聯網，照片僅儲存在您的本地設備，不上傳、不分享；</li>
+                    <li>清單及通知相關數據：您創建的出行檢查清單、設定的定時提醒參數，僅用於本地通知提醒及清單核對，不涉及任何資訊收集與傳輸；</li>
+                    <li>本地儲存數據：上述所有數據（照片、清單、提醒參數）均僅儲存在您的個人移動設備本地，完全由您自主控制，我們無法訪問、獲取或傳輸該等數據。</li>
+                </ol>
+                
+                <h3>（三）使用目的</h3>
+                <p>因本App不收集任何用戶個人資訊，僅在您本地設備儲存您主動生成的數據，故不存在「個人資訊使用」的情形，您本地儲存的數據僅用於您自身使用本App的三個核心功能：</p>
+                <ol>
+                    <li>拍照留證功能：您拍攝的照片用於您出行後核對確認出行前事項（如水電是否關閉），僅您可在本地查看、修改、刪除；</li>
+                    <li>通知提醒功能：您設定的定時提醒參數，用於本App在本地向您推送檢查清單提醒，不涉及任何資訊傳輸；</li>
+                    <li>本地儲存功能：用於安全儲存您的照片、清單及提醒參數，保障您下次使用App時可正常查看，數據僅保存在您的本地設備；</li>
+                    <li>保障產品及服務安全：僅針對本地數據進行安全防護，防范本地數據丟失、篡改風險，保護您的本地數據安全；</li>
+                    <li>遵守各地區法律法規及監管要求，不涉及任何個人資訊收集、傳輸，故無需履行資訊披露等相關義務。</li>
+                </ol>
+            </div>
+            
+            <div class="section">
+                <h2>三、個人資訊的儲存與安全</h2>
+                
+                <h3>（一）儲存地點</h3>
+                <p>本App為純本地應用，所有數據（照片、清單、提醒參數）均僅儲存在您的個人移動設備本地，不上傳至任何雲端伺服器，不進行任何跨設備、跨地區的數據傳輸，具體儲存說明如下：</p>
+                <ul>
+                    <li>所有地區用戶的相關數據（照片、清單、提醒參數），均僅儲存在您本人的移動設備本地，不儲存在任何第三方伺服器或我們的伺服器，不進行任何跨境數據傳輸；</li>
+                    <li>數據儲存完全遵循各地區隱私法規要求，僅由您自主控制，您可隨時通過App操作刪除本地數據，無需經過我們審核。</li>
+                </ul>
+                
+                <h3>（二）儲存期限</h3>
+                <p>我們將按照「最小必要期限」儲存您的個人資訊，僅保留為實現使用目的所必需的最短時間。當個人資訊不再需要時，我們將採取合理措施（如刪除、匿名化處理）徹底清除您的個人資訊，或使其無法被識別。若法律法規對儲存期限有明確要求，我們將嚴格按照法規要求執行。</p>
+                
+                <h3>（三）安全保障</h3>
+                <p>我們已採取符合各地區法規要求的本地安全保護措施，保障您儲存在本地設備的數據安全，防范本地數據泄露、篡改、丟失等風險：</p>
+                <ol>
+                    <li>技術保障：採用設備系統自帶的加密技術，保護您本地儲存的照片、清單等數據安全，防止數據被非法訪問；</li>
+                    <li>管理保障：我們不獲取、不訪問您的任何本地數據，無任何員工可接觸到您的本地數據，不設置任何數據訪問權限；</li>
+                    <li>應急處置：若您的本地數據因設備故障、誤操作等原因丟失，我們可提供操作指引幫助您嘗試恢復（不涉及數據獲取），若發生本地數據被非法篡改，我們將提供技術建議協助您處理。</li>
+                </ol>
+                <p>請注意，本App不進行任何網路數據傳輸，所有數據均僅儲存在您的本地設備，數據安全主要依賴於您的設備安全。請您妥善保管自己的設備，設定設備鎖屏密碼等安全保護措施，避免因設備丟失、被盜等自身操作不當導致本地數據泄露。</p>
+            </div>
+            
+            <div class="section">
+                <h2>四、個人資訊的披露與共享</h2>
+                <p>因本App為純本地應用，不收集、不儲存、不傳輸任何用戶個人資訊，也不獲取您的任何本地數據，故不存在向任何第三方披露、共享個人資訊或本地數據的情形，具體說明如下：</p>
+                <ol>
+                    <li>我們不與任何第三方服務提供商合作，不使用任何第三方SDK，故不存在與第三方共享數據的情況；</li>
+                    <li>遵守法律法規及監管要求時，因我們不持有任何您的個人資訊及本地數據，故無需向執法機關、司法機關披露任何相關資訊；</li>
+                    <li>緊急情況下，因我們無法訪問您的本地數據，故無法通過披露數據的方式保護相關權益，您可自行通過設備操作保護本地數據安全；</li>
+                    <li>您主動向第三方披露自己的本地數據（如將照片分享給他人），相關責任由您自行承擔，與我們無關；</li>
+                    <li>因我們不收集任何可識別個人的資訊，故不存在匿名化處理資訊的相關操作。</li>
+                </ol>
+                <p>對於歐盟、EEA地區用戶，我們嚴格按照GDPR要求，不收集、不傳輸任何個人資訊，不與任何第三方共享數據，完全符合GDPR相關合規要求。</p>
+            </div>
+            
+            <div class="section">
+                <h2>五、用戶的權利</h2>
+                <p>根據各地區隱私法規要求，結合本App純本地、不收集任何資訊的特點，您享有以下與本地數據相關的權利，我們將為您提供便捷的權利行使途徑：</p>
+                <ol>
+                    <li>訪問權：您有權隨時通過本App訪問您儲存在本地的所有數據（照片、清單），自由查看相關內容；</li>
+                    <li>更正權：若您發現本地清單內容有誤、照片需替換，有權通過App操作直接更正、替換相關數據；</li>
+                    <li>刪除權：您有權隨時通過App操作，刪除本地儲存的照片、清單及提醒參數，刪除後數據將在您的設備中徹底清除，我們無法恢復；</li>
+                    <li>撤回同意權：您有權隨時撤回對本App使用拍照、本地儲存、通知功能的授權，撤回授權後，App將無法使用相關功能，但不影響您已儲存的本地數據；</li>
+                    <li>數據可攜帶權：根據相關法規要求（如GDPR），您有權通過設備自帶功能，導出本App儲存在本地的相關數據（照片、清單），我們不干預、不限制該操作；</li>
+                    <li>反對權：因本App不收集任何資訊、不推送任何行銷內容，故無需您行使反對權；</li>
+                    <li>投訴舉報權：若您認為我們的服務違反本協議或相關法規，有權向我們投訴，或向所在地區的隱私監管機構舉報。</li>
+                </ol>
+                <p>您可通過以下方式行使上述權利，我們將在收到您的申請後，按照各地區法規要求的時限，及時處理並回覆您：客服郵箱：fz_young@163.com。</p>
+            </div>
+            
+            <div class="section">
+                <h2>六、第三方相關說明</h2>
+                <p>本App為純本地應用，不包含任何第三方提供的鏈接、插件、SDK等，不與任何第三方合作，不跳轉至第三方服務頁面，故不存在第三方個人資訊處理行為。</p>
+            </div>
+            
+            <div class="section">
+                <h2>七、協議的變更與更新</h2>
+                <p>我們可能會根據App功能更新、業務調整或各地區隱私法規變化，不定期更新本協議。更新後的協議將通過App內彈窗方式通知您，您可隨時在App內查看最新版本的協議。</p>
+                <p>若您繼續使用我們的產品或服務，即視為您同意變更後的協議；若您不同意變更後的協議，應立即停止使用我們的產品或服務，並註銷您的帳號，我們將按照本協議約定處理您的個人資訊。</p>
+            </div>
+            
+            <div class="section">
+                <h2>八、未成年人保護</h2>
+                <p>我們高度重視未成年人的個人資訊保護，嚴格遵守各地區關於未成年人個人資訊保護的法律法規（如COPPA、GDPR中關於兒童資訊的保護要求）。</p>
+                <p>若您是未成年人（中國大陸：未滿18周歲；歐盟：未滿16周歲；其他地區根據當地法規界定），應在監護人的陪同下使用我們的產品或服務，監護人應仔細閱讀本協議，同意後再允許未成年人使用。本App不收集任何未成年人的個人資訊，未成年人使用時拍攝的照片、創建的清單均僅儲存在本地設備，監護人可協助未成年人管理本地數據，若發現相關數據需刪除，可通過App操作直接刪除。</p>
+            </div>
+            
+            <div class="section">
+                <h2>九、法律適用與爭議解決</h2>
+                
+                <h3>（一）法律適用</h3>
+                <p>本協議的訂立、履行、解釋及爭議解決，適用您所在地區的隱私保護法律法規。若您所在地區的法律法規與本協議條款存在衝突，以該地區的法律法規為準；若本協議條款未涵蓋該地區法律法規的要求，按照該地區法律法規執行。</p>
+                
+                <h3>（二）爭議解決</h3>
+                <p>若您與我們就本協議的履行、個人資訊保護等事項發生爭議，應首先通過友好協商解決；協商不成的，您可向您所在地區的有管轄權的法院提起訴訟，或向當地隱私監管機構投訴。</p>
+            </div>
+            
+            <div class="section">
+                <h2>十、聯繫方式</h2>
+                <p>若您對本協議有任何疑問、投訴、建議，或需要行使本地數據相關權利，可通過以下方式聯繫我們：</p>
+                <p>- 客服郵箱：fz_young@163.com</p>
+                <p>我們將在收到您的消息後，及時進行處理並回覆您。</p>
+            </div>
+            
+            <div class="section">
+                <h2>十一、其他</h2>
+                <p>本協議自您同意之日起生效，有效期至您停止使用我們的產品或服務且我們刪除您的個人資訊之日止。</p>
+                <p>若本協議中的任何條款被認定為無效或不可執行，不影響其他條款的效力，其他條款仍應繼續履行。</p>
+                <p>離家檢查</p>
+                <p>更新日期：2026-03-02 15:10:10</p>
+            </div>
+        </div>
+        
+        <div id="en" class="content" style="display: none;">
+            <h1>Privacy Agreement</h1>
+            
+            <div class="section">
+                <p>This Privacy Agreement (hereinafter referred to as "this Agreement") is formulated by Leave Home Check (hereinafter referred to as "we" or "us") to regulate our collection, storage, use, disclosure, and protection of users' (hereinafter referred to as "you" or "your") personal information, and to safeguard the security of your personal information and your legitimate rights and interests. This Agreement applies to all users of our products or services, covering the Chinese mainland, Hong Kong, Macau, and Taiwan regions, as well as countries and regions such as the European Union (EU), European Economic Area (EEA), the United States, Japan, and South Korea. We strictly comply with relevant privacy protection laws and regulations in each region, including but not limited to:</p>
+                
+                <ul>
+                    <li>Chinese mainland: Personal Information Protection Law of the People's Republic of China, Cybersecurity Law of the People's Republic of China, Data Security Law of the People's Republic of China;</li>
+                    <li>Hong Kong, China: Personal Data (Privacy) Ordinance (PDPO);</li>
+                    <li>Taiwan, China: Personal Data Protection Act (PDPA);</li>
+                    <li>Macau, China: Personal Data Protection Law;</li>
+                    <li>Europe and the United States: EU General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA/CPRA), Children's Online Privacy Protection Act (COPPA);</li>
+                    <li>Japan: Act on Protection of Personal Information;</li>
+                    <li>South Korea: Personal Information Protection Act (KCPA).</li>
+                </ul>
+                
+                <p>By downloading, installing, registering, or using our products or services, you are deemed to have fully read, understood, and agreed to all terms of this Agreement, including our agreements regarding the collection, storage, use, and disclosure of personal information. If you do not agree to this Agreement, please do not use our products or services.</p>
+            </div>
+            
+            <div class="section">
+                <h2>1. Scope of Application</h2>
+                <p>This Agreement applies to all products and services provided by us, including but not limited to Apps, websites, mini-programs, and clients, covering all personal information and usage behaviors generated during your use of relevant products and services. Regardless of the region you are in, your use of our products or services is subject to this Agreement, and we will make additional compliance arrangements for personal information protection in accordance with the laws and regulations of your region.</p>
+            </div>
+            
+            <div class="section">
+                <h2>2. Collection and Use of Personal Information</h2>
+                
+                <h3>(1) Collection Principles</h3>
+                <p>We follow the principles of "legality, legitimacy, necessity, and good faith". As this App is a purely local utility checklist application, its core functions do not require the collection of any user personal information. Therefore, we do not collect, store, or transmit any of your personal information or device information, and only store data actively generated by you on your local device (such as taken photos and created checklists).</p>
+                
+                <h3>(2) Scope of Collection</h3>
+                <p>This App is a purely local application and does not collect any user personal information or device information. It only stores data generated by your active operations on your local device. The specific local storage content related to functions is as follows (none of which is uploaded to any cloud server):</p>
+                <ol>
+                    <li>Photo evidence-related data: Photos taken through the App's camera function are only used as evidence for your personal pre-trip verification (such as checking the status of water and electricity switches). The shooting process is offline, and photos are only stored on your local device, not uploaded or shared;</li>
+                    <li>Checklist and notification-related data: The travel checklists you create and the scheduled reminder parameters you set are only used for local notification reminders and checklist verification, not involving any information collection or transmission;</li>
+                    <li>Local storage data: All the above data (photos, checklists, reminder parameters) are only stored on your personal mobile device locally, fully controlled by you, and we cannot access, obtain, or transmit such data.</li>
+                </ol>
+                
+                <h3>(3) Purpose of Use</h3>
+                <p>As this App does not collect any user personal information and only stores data actively generated by you on your local device, there is no "use of personal information". The data stored locally by you is only used for your own use of the App's three core functions:</p>
+                <ol>
+                    <li>Photo evidence function: Photos you take are used for you to verify pre-trip items (such as whether water and electricity are turned off) after your trip, and only you can view, modify, or delete them locally;</li>
+                    <li>Notification reminder function: The scheduled reminder parameters you set are used for the App to push checklist reminders to you locally, not involving any information transmission;</li>
+                    <li>Local storage function: Used to securely store your photos, checklists, and reminder parameters, ensuring you can view them normally when using the App next time, with data only stored on your local device;</li>
+                    <li>Ensuring product and service security: Only providing security protection for local data, preventing risks of local data loss or tampering, and protecting the security of your local data;</li>
+                    <li>Complying with laws, regulations, and regulatory requirements in each region, not involving any personal information collection or transmission, so no need to fulfill information disclosure and other related obligations.</li>
+                </ol>
+            </div>
+            
+            <div class="section">
+                <h2>3. Storage and Security of Personal Information</h2>
+                
+                <h3>(1) Storage Location</h3>
+                <p>This App is a purely local application, and all data (photos, checklists, reminder parameters) are only stored on your personal mobile device locally, not uploaded to any cloud server, and no cross-device or cross-regional data transmission is conducted. The specific storage instructions are as follows:</p>
+                <ul>
+                    <li>Relevant data (photos, checklists, reminder parameters) of users in all regions are only stored on your own mobile device locally, not stored on any third-party server or our server, and no cross-border data transmission is conducted;</li>
+                    <li>Data storage fully complies with privacy regulations in each region, controlled solely by you. You can delete local data at any time through App operations without our review.</li>
+                </ul>
+                
+                <h3>(2) Storage Period</h3>
+                <p>We will store your personal information in accordance with the "minimum necessary period", retaining only the shortest time necessary to achieve the purpose of use. When personal information is no longer needed, we will take reasonable measures (such as deletion, anonymization) to completely clear your personal information or make it unidentifiable. If laws and regulations have clear requirements for storage periods, we will strictly comply with such regulatory requirements.</p>
+                
+                <h3>(3) Security Measures</h3>
+                <p>We have adopted local security protection measures that meet regulatory requirements in each region to ensure the security of data stored on your local device and prevent risks such as local data leakage, tampering, and loss:</p>
+                <ol>
+                    <li>Technical measures: Using encryption technology built into the device system to protect the security of photos, checklists, and other data stored locally on your device, preventing unauthorized access to data;</li>
+                    <li>Management measures: We do not obtain or access any of your local data, no employee can access your local data, and no data access permissions are set;</li>
+                    <li>Emergency response: If your local data is lost due to device failure, incorrect operation, etc., we can provide operation guidelines to help you try to recover (not involving data acquisition). If local data is illegally tampered with, we will provide technical advice to assist you in handling it.</li>
+                </ol>
+                <p>Please note that this App does not conduct any network data transmission, and all data is only stored on your local device. Data security mainly depends on the security of your device. Please properly keep your device, set device lock screen passwords and other security protection measures, and avoid local data leakage caused by improper operations such as device loss or theft.</p>
+            </div>
+            
+            <div class="section">
+                <h2>4. Disclosure and Sharing of Personal Information</h2>
+                <p>As this App is a purely local application, it does not collect, store, or transmit any user personal information, nor does it obtain any of your local data. Therefore, there is no situation of disclosing or sharing personal information or local data to any third party. The specific explanation is as follows:</p>
+                <ol>
+                    <li>We do not cooperate with any third-party service providers and do not use any third-party SDKs, so there is no situation of sharing data with third parties;</li>
+                    <li>When complying with laws, regulations, and regulatory requirements, since we do not hold any of your personal information or local data, there is no need to disclose any relevant information to law enforcement or judicial authorities;</li>
+                    <li>In emergency situations, since we cannot access your local data, we cannot protect related rights and interests by disclosing data. You can protect the security of local data through device operations by yourself;</li>
+                    <li>If you actively disclose your local data to third parties (such as sharing photos with others), the relevant responsibilities shall be borne by you, and have nothing to do with us;</li>
+                    <li>Since we do not collect any personally identifiable information, there are no related operations for anonymizing information.</li>
+                </ol>
+                <p>For users in the EU and EEA regions, we strictly comply with GDPR requirements, do not collect or transmit any personal information, do not share data with any third parties, and fully comply with relevant GDPR compliance requirements.</p>
+            </div>
+            
+            <div class="section">
+                <h2>5. User Rights</h2>
+                <p>According to privacy regulations in each region, combined with the characteristics of this App being purely local and not collecting any information, you enjoy the following rights related to local data, and we will provide you with convenient channels to exercise these rights:</p>
+                <ol>
+                    <li>Right of access: You have the right to access all data (photos, checklists) stored locally by you through this App at any time, and freely view the relevant content;</li>
+                    <li>Right of correction: If you find errors in local checklist content or need to replace photos, you have the right to directly correct or replace relevant data through App operations;</li>
+                    <li>Right of deletion: You have the right to delete photos, checklists, and reminder parameters stored locally at any time through App operations. After deletion, the data will be completely cleared from your device, and we cannot recover it;</li>
+                    <li>Right to withdraw consent: You have the right to withdraw authorization for the App to use camera, local storage, and notification functions at any time. After withdrawing authorization, the App will be unable to use related functions, but it will not affect the local data you have stored;</li>
+                    <li>Right to data portability: According to relevant regulatory requirements (such as GDPR), you have the right to export relevant data (photos, checklists) stored locally by this App through device-built functions, and we do not interfere with or restrict this operation;</li>
+                    <li>Right to object: Since this App does not collect any information or push any marketing content, there is no need for you to exercise the right to object;</li>
+                    <li>Right to complaint and report: If you believe that our services violate this Agreement or relevant regulations, you have the right to complain to us or report to the privacy regulatory authorities in your region.</li>
+                </ol>
+                <p>You can exercise the above rights through the following methods, and we will process and reply to you in a timely manner within the time limit required by regulations in each region after receiving your application: Customer Service Email: fz_young@163.com.</p>
+            </div>
+            
+            <div class="section">
+                <h2>6. Third-Party Related Instructions</h2>
+                <p>This App is a purely local application, does not contain any links, plugins, SDKs, etc. provided by third parties, does not cooperate with any third parties, and does not redirect to third-party service pages. Therefore, there is no third-party personal information processing behavior.</p>
+            </div>
+            
+            <div class="section">
+                <h2>7. Changes and Updates to the Agreement</h2>
+                <p>We may update this Agreement from time to time based on App function updates, business adjustments, or changes in privacy regulations in each region. The updated Agreement will be notified to you through in-App pop-ups, and you can view the latest version of the Agreement in the App at any time.</p>
+                <p>If you continue to use our products or services, it means you agree to the changed Agreement; if you do not agree to the changed Agreement, you should immediately stop using our products or services and cancel your account, and we will handle your personal information in accordance with the provisions of this Agreement.</p>
+            </div>
+            
+            <div class="section">
+                <h2>8. Protection of Minors</h2>
+                <p>We attach great importance to the protection of minors' personal information and strictly comply with laws and regulations regarding the protection of minors' personal information in each region (such as COPPA, GDPR requirements for the protection of children's information).</p>
+                <p>If you are a minor (Chinese mainland: under 18 years old; EU: under 16 years old; other regions defined according to local regulations), you should use our products or services under the accompaniment of a guardian. The guardian should carefully read this Agreement and allow the minor to use it only after agreeing. This App does not collect any personal information of minors. Photos taken and checklists created by minors when using the App are only stored on local devices. Guardians can assist minors in managing local data, and if they find that relevant data needs to be deleted, they can directly delete it through App operations.</p>
+            </div>
+            
+            <div class="section">
+                <h2>9. Applicable Law and Dispute Resolution</h2>
+                
+                <h3>(1) Applicable Law</h3>
+                <p>The formation, performance, interpretation, and dispute resolution of this Agreement shall be governed by the privacy protection laws and regulations of the region where you are located. If the laws and regulations of your region conflict with the terms of this Agreement, the laws and regulations of that region shall prevail; if the terms of this Agreement do not cover the requirements of the laws and regulations of that region, the laws and regulations of that region shall be followed.</p>
+                
+                <h3>(2) Dispute Resolution</h3>
+                <p>If you have any dispute with us regarding the performance of this Agreement, personal information protection, etc., you should first resolve it through friendly negotiation; if negotiation fails, you can file a lawsuit with the competent court in your region or complain to the local privacy regulatory authority.</p>
+            </div>
+            
+            <div class="section">
+                <h2>10. Contact Information</h2>
+                <p>If you have any questions, complaints, suggestions about this Agreement, or need to exercise rights related to local data, you can contact us through the following methods:</p>
+                <p>- Customer Service Email: fz_young@163.com</p>
+                <p>We will process and reply to you in a timely manner after receiving your message.</p>
+            </div>
+            
+            <div class="section">
+                <h2>11. Other</h2>
+                <p>This Agreement shall take effect from the date you agree to it and remain valid until the date you stop using our products or services and we delete your personal information.</p>
+                <p>If any provision of this Agreement is deemed invalid or unenforceable, it shall not affect the validity of other provisions, which shall continue to be performed.</p>
+                <p>Leave Home Check</p>
+                <p>Update Date: 2026-03-02 15:10:10</p>
+            </div>
+        </div>
+        
+        <div id="ja" class="content" style="display: none;">
+            <h1>プライバシー同意書</h1>
+            
+            <div class="section">
+                <p>本プライバシー同意書（以下「本同意書」といいます）は、離家檢查（以下「当社」といいます）によって作成され、ユーザー（以下「お客様」といいます）の個人情報の収集、保存、使用、開示及び保護に関する行為を規範化し、お客様の個人情報の安全性と合法的権益を保護することを目的としています。本同意書は、当社の製品またはサービスを使用するすべてのユーザーに適用され、中国本土、香港、マカオ、台湾地域、および欧州連合（EU）、欧州経済領域（EEA）、米国、日本、韓国などの国および地域を対象とし、各地域の関連プライバシー保護法令を厳格に遵守します。これには以下のものが含まれますが、これらに限定されません：</p>
+                
+                <ul>
+                    <li>中国本土：中華人民共和国個人情報保護法、中華人民共和国ネットワークセキュリティ法、中華人民共和国データセキュリティ法；</li>
+                    <li>中国香港：個人データ（プライバシー）条例（PDPO）；</li>
+                    <li>中国台湾：個人データ保護法（PDPA）；</li>
+                    <li>中国マカオ：個人データ保護法；</li>
+                    <li>欧米地域：EU一般データ保護規則（GDPR）、カリフォルニア州消費者プライバシー法（CCPA/CPRA）、児童オンラインプライバシー保護法（COPPA）；</li>
+                    <li>日本：個人情報保護法；</li>
+                    <li>韓国：個人情報保護法（KCPA）。</li>
+                </ul>
+                
+                <p>お客様が当社の製品またはサービスをダウンロード、インストール、登録、または使用することにより、お客様は本同意書の全ての条項、個人情報の収集、保存、使用、開示に関する当社の合意を十分に読み、理解し、同意したものとみなされます。本同意書に同意されない場合は、当社の製品またはサービスを使用しないでください。</p>
+            </div>
+            
+            <div class="section">
+                <h2>1. 適用範囲</h2>
+                <p>本同意書は、当社が提供するすべての製品及びサービスに適用され、App、ウェブサイト、ミニプログラム、クライアントなどを含み、お客様が関連製品及びサービスを使用する過程で生成されるすべての個人情報及び使用行為を対象とします。お客様がどの地域にいようとも、当社の製品またはサービスを使用することは本同意書の拘束を受け、当社はお客様の地域の法令に基づいて、個人情報保護に関する追加のコンプライアンス措置を講じます。</p>
+            </div>
+            
+            <div class="section">
+                <h2>2. 個人情報の収集と使用</h2>
+                
+                <h3>（1）収集原則</h3>
+                <p>当社は「合法性、正当性、必要性、誠実性」の原則に従います。本Appは純粋なローカルツール型チェックリストアプリであるため、コア機能にはユーザーの個人情報の収集は必要ありません。したがって、当社はお客様の個人情報やデバイス情報を収集、保存、送信することはなく、お客様が能動的に生成したデータ（撮影した写真、作成したチェックリストなど）のみをお客様のローカルデバイスに保存します。</p>
+                
+                <h3>（2）収集範囲</h3>
+                <p>本Appは純粋なローカルアプリであり、ユーザーの個人情報やデバイス情報を収集することはなく、お客様の能動的な操作によって生成されたデータのみをお客様のローカルデバイスに保存します。機能に関連する具体的なローカル保存内容は以下のとおりです（いずれもクラウドサーバーにアップロードされません）：</p>
+                <ol>
+                    <li>写真証拠関連データ：本Appのカメラ機能を通じて撮影された写真は、お客様の個人の旅行前確認事項（水道や電気のスイッチの状態など）の証拠としてのみ使用され、撮影過程はオフラインで行われ、写真はお客様のローカルデバイスにのみ保存され、アップロードや共有はされません；</li>
+                    <li>チェックリスト及び通知関連データ：お客様が作成した旅行チェックリスト、設定した定期リマインダーパラメータは、ローカル通知リマインダーとチェックリストの確認のみに使用され、情報の収集や送信は関与しません；</li>
+                    <li>ローカル保存データ：上記のすべてのデータ（写真、チェックリスト、リマインダーパラメータ）は、お客様の個人のモバイルデバイスのローカルにのみ保存され、完全にお客様が自主的に管理し、当社はこれらのデータにアクセス、取得、送信することはできません。</li>
+                </ol>
+                
+                <h3>（3）使用目的</h3>
+                <p>本Appはユーザーの個人情報を収集せず、お客様が能動的に生成したデータのみをお客様のローカルデバイスに保存するため、「個人情報の使用」の状況は存在しません。お客様がローカルに保存したデータは、お客様自身が本Appの3つのコア機能を使用するためにのみ使用されます：</p>
+                <ol>
+                    <li>写真証拠機能：お客様が撮影した写真は、旅行後に旅行前の事項（水道や電気がオフになっているかどうかなど）を確認するために使用され、ローカルではお客様のみが表示、修正、削除することができます；</li>
+                    <li>通知リマインダー機能：お客様が設定した定期リマインダーパラメータは、本Appがローカルでチェックリストのリマインダーをプッシュするために使用され、情報の送信は関与しません；</li>
+                    <li>ローカル保存機能：お客様の写真、チェックリスト、リマインダーパラメータを安全に保存し、次回Appを使用する際に正常に表示できるようにするために使用され、データはお客様のローカルデバイスにのみ保存されます；</li>
+                    <li>製品及びサービスの安全性の確保：ローカルデータに対するセキュリティ保護のみを提供し、ローカルデータの損失や改ざんのリスクを防ぎ、お客様のローカルデータの安全性を保護します；</li>
+                    <li>各地域の法令及び規制要件の遵守：個人情報の収集や送信を関与しないため、情報開示などの関連義務を履行する必要はありません。</li>
+                </ol>
+            </div>
+            
+            <div class="section">
+                <h2>3. 個人情報の保存とセキュリティ</h2>
+                
+                <h3>（1）保存場所</h3>
+                <p>本Appは純粋なローカルアプリであり、すべてのデータ（写真、チェックリスト、リマインダーパラメータ）はお客様の個人のモバイルデバイスのローカルにのみ保存され、いかなるクラウドサーバーにもアップロードされず、デバイス間や地域間のデータ送信は行われません。具体的な保存についての説明は以下のとおりです：</p>
+                <ul>
+                    <li>すべての地域のユーザーの関連データ（写真、チェックリスト、リマインダーパラメータ）は、お客様自身のモバイルデバイスのローカルにのみ保存され、いかなる第三者サーバーや当社のサーバーにも保存されず、国境を越えたデータ送信は行われません；</li>
+                    <li>データの保存は各地域のプライバシー規制の要求を完全に遵守し、お客様が自主的に管理します。お客様はAppの操作を通じていつでもローカルデータを削除することができ、当社の承認は必要ありません。</li>
+                </ul>
+                
+                <h3>（2）保存期間</h3>
+                <p>当社は「最小必要期間」に従ってお客様の個人情報を保存し、使用目的を達成するために必要な最短時間のみを保持します。個人情報が不要になった場合、当社は合理的な措置（削除、匿名化処理など）を講じてお客様の個人情報を完全に消去するか、識別不能にします。法令に保存期間について明確な要求がある場合、当社は法令の要求に厳密に従います。</p>
+                
+                <h3>（3）セキュリティ対策</h3>
+                <p>当社は各地域の規制要件を満たすローカルセキュリティ保護措置を講じており、お客様のローカルデバイスに保存されたデータの安全性を確保し、ローカルデータの漏洩、改ざん、損失などのリスクを防ぎます：</p>
+                <ol>
+                    <li>技術的対策：デバイスシステムに組み込まれた暗号化技術を使用して、お客様のデバイスにローカルに保存された写真、チェックリストなどのデータの安全性を保護し、データへの不正アクセスを防止します；</li>
+                    <li>管理的対策：当社はお客様のいかなるローカルデータも取得またはアクセスせず、どの従業員もお客様のローカルデータにアクセスすることができず、データアクセス権限は設定されていません；</li>
+                    <li>緊急対応：お客様のローカルデータがデバイスの故障、誤操作などの理由で失われた場合、当社は（データの取得を含まない）回復を試みるための操作ガイダンスを提供することができます。ローカルデータが不正に改ざんされた場合、当社は対処を支援するための技術的アドバイスを提供します。</li>
+                </ol>
+                <p>なお、本Appはいかなるネットワークデータ送信も行わず、すべてのデータはお客様のローカルデバイスにのみ保存されるため、データの安全性は主にお客様のデバイスの安全性に依存します。お客様はデバイスを適切に保管し、デバイスのロック画面パスワードなどのセキュリティ保護措置を設定し、デバイスの紛失、盗難などの操作ミスによるローカルデータの漏洩を避けてください。</p>
+            </div>
+            
+            <div class="section">
+                <h2>4. 個人情報の開示と共有</h2>
+                <p>本Appは純粋なローカルアプリであるため、ユーザーの個人情報を収集、保存、送信することはなく、お客様のいかなるローカルデータも取得しません。したがって、いかなる第三者に個人情報またはローカルデータを開示または共有する状況は存在しません。具体的な説明は以下のとおりです：</p>
+                <ol>
+                    <li>当社はいかなる第三者サービスプロバイダーとも提携せず、いかなる第三者SDKも使用しないため、第三者とのデータ共有の状況は存在しません；</li>
+                    <li>法令や規制要件を遵守する場合、当社はお客様の個人情報やローカルデータを保持していないため、执法機関や司法機関に関連情報を開示する必要はありません；</li>
+                    <li>緊急の場合、当社はお客様のローカルデータにアクセスすることができないため、データを開示することで関連権益を保護することはできません。お客様はデバイスの操作を通じてローカルデータの安全性を保護することができます；</li>
+                    <li>お客様が第三者に自身のローカルデータを開示した場合（写真を他人と共有するなど）、関連する責任はお客様自身が負い、当社とは関係ありません；</li>
+                    <li>当社は個人を識別できる情報を収集しないため、情報の匿名化処理の関連操作は存在しません。</li>
+                </ol>
+                <p>EU及びEEA地域のユーザーについては、当社はGDPRの要求に厳密に従い、個人情報を収集または送信することなく、いかなる第三者ともデータを共有せず、GDPRの関連コンプライアンス要件を完全に満たしています。</p>
+            </div>
+            
+            <div class="section">
+                <h2>5. ユーザーの権利</h2>
+                <p>各地域のプライバシー規制の要求に基づき、本Appが純粋にローカルであり、いかなる情報も収集しないという特徴を踏まえて、お客様は以下のローカルデータに関する権利を享有し、当社はお客様に権利行使のための便利な手段を提供します：</p>
+                <ol>
+                    <li>アクセス権：お客様はいつでも本Appを通じてローカルに保存されたすべてのデータ（写真、チェックリスト）にアクセスし、関連コンテンツを自由に表示する権利があります；</li>
+                    <li>訂正権：お客様がローカルチェックリストの内容に誤りがあることを発見したり、写真を交換する必要がある場合、Appの操作を通じて直接関連データを訂正または交換する権利があります；</li>
+                    <li>削除権：お客様はいつでもAppの操作を通じて、ローカルに保存された写真、チェックリスト、リマインダーパラメータを削除する権利があります。削除後、データはお客様のデバイスから完全に消去され、当社は回復することができません；</li>
+                    <li>同意撤回権：お客様はいつでも本Appがカメラ、ローカルストレージ、通知機能を使用するための承認を撤回する権利があります。承認を撤回すると、Appは関連機能を使用できなくなりますが、既に保存されているローカルデータには影響しません；</li>
+                    <li>データ持ち出し権：関連規制の要求（GDPRなど）に基づき、お客様はデバイスに組み込まれた機能を通じて、本Appがローカルに保存している関連データ（写真、チェックリスト）をエクスポートする権利があります。当社はこの操作を干渉または制限しません；</li>
+                    <li>反対権：本Appはいかなる情報も収集せず、いかなるマーケティングコンテンツもプッシュしないため、お客様が反対権を行使する必要はありません；</li>
+                    <li>苦情申告権：当社のサービスが本同意書または関連規制に違反しているとお客様が考える場合、当社に苦情を申し立てたり、お客様の地域のプライバシー監督機関に通報したりする権利があります。</li>
+                </ol>
+                <p>お客様は以下の方法を通じて上記の権利を行使することができ、当社はお客様の申請を受けた後、各地域の規制で要求される期限内に、タイムリーに処理して回答します：カスタマーサービスメール：fz_young@163.com。</p>
+            </div>
+            
+            <div class="section">
+                <h2>6. 第三者関連の説明</h2>
+                <p>本Appは純粋なローカルアプリであり、第三者によって提供されるリンク、プラグイン、SDKなどを含まず、いかなる第三者とも提携せず、第三者のサービスページにリダイレクトしません。したがって、第三者による個人情報処理行為は存在しません。</p>
+            </div>
+            
+            <div class="section">
+                <h2>7. 同意書の変更と更新</h2>
+                <p>当社は、Appの機能の更新、業務の調整、または各地域のプライバシー規制の変更に基づいて、本同意書を随時更新する場合があります。更新された同意書は、App内のポップアップを通じてお客様に通知され、お客様はいつでもApp内で最新版の同意書を確認することができます。</p>
+                <p>お客様が当社の製品またはサービスの使用を継続することは、変更後の同意書に同意することを意味します。変更後の同意書に同意しない場合は、直ちに当社の製品またはサービスの使用を停止し、アカウントを解消してください。当社は本同意書の定めに従ってお客様の個人情報を取り扱います。</p>
+            </div>
+            
+            <div class="section">
+                <h2>8. 未成年者の保護</h2>
+                <p>当社は未成年者の個人情報の保護を非常に重視しており、各地域の未成年者の個人情報保護に関する法令（COPPA、GDPRの児童情報保護要件など）を厳格に遵守しています。</p>
+                <p>お客様が未成年者である場合（中国本土：18歳未満；EU：16歳未満；その他の地域は現地の法令に従って定義）、保護者の同伴の下で当社の製品またはサービスを使用する必要があります。保護者は本同意書をよく読み、同意した上で未成年者に使用を許可してください。本Appは未成年者の個人情報を収集することはなく、未成年者が使用する際に撮影した写真や作成したチェックリストはローカルデバイスにのみ保存されます。保護者は未成年者のローカルデータの管理を支援することができ、関連データを削除する必要がある場合、Appの操作を通じて直接削除することができます。</p>
+            </div>
+            
+            <div class="section">
+                <h2>9. 適用法律と紛争解決</h2>
+                
+                <h3>（1）適用法律</h3>
+                <p>本同意書の締結、履行、解釈及び紛争解決は、お客様の所在地のプライバシー保護法令が適用されます。お客様の地域の法令と本同意書の条項に抵触がある場合、当該地域の法令が優先されます；本同意書の条項が当該地域の法令の要求をカバーしていない場合、当該地域の法令に従います。</p>
+                
+                <h3>（2）紛争解決</h3>
+                <p>お客様と当社の間で本同意書の履行、個人情報保護などに関する紛争が発生した場合、まず友好的な協議によって解決する必要があります。協議が成立しない場合、お客様は所在地の管轄権を有する裁判所に訴えを提起するか、地元のプライバシー監督機関に苦情を申し立てることができます。</p>
+            </div>
+            
+            <div class="section">
+                <h2>10. お問い合わせ先</h2>
+                <p>本同意書に関する質問、苦情、提案がある場合、またはローカルデータ関連の権利を行使する必要がある場合は、以下の方法で当社にお問い合わせください：</p>
+                <p>- カスタマーサービスメール：fz_young@163.com</p>
+                <p>当社はお客様からのメッセージを受信した後、タイムリーに処理して回答します。</p>
+            </div>
+            
+            <div class="section">
+                <h2>11. その他</h2>
+                <p>本同意書はお客様が同意した日から効力を生じ、お客様が当社の製品またはサービスの使用を停止し、当社がお客様の個人情報を削除した日まで有効です。</p>
+                <p>本同意書のいかなる条項が無効または執行不能と認定された場合でも、他の条項の効力に影響は及ばず、他の条項は引き続き履行されるものとします。</p>
+                <p>離家檢查</p>
+                <p>更新日：2026年3月2日 15:10:10</p>
+            </div>
+        </div>
+        
+        <div id="ko" class="content" style="display: none;">
+            <h1>개인정보 보호 동의서</h1>
+            
+            <div class="section">
+                <p>본 개인정보 보호 동의서（이하「본 동의서」라 함）는 離家檢查（이하「당사」라 함）에 의해 제정되어 사용자（이하「귀하」라 함）의 개인정보 수집、저장、사용、공개 및 보호 등에 관한 행위를 규범화하고，귀하의 개인정보 안전 및 합법적 권익을 보호하는 것을 목적으로 합니다。본 동의서는 당사의 제품 또는 서비스를 사용하는 모든 사용자에게 적용되며，중국 본토、홍콩、마카오、대만 지역 및 유럽연합（EU）、유럽경제구역（EEA）、미국、일본、한국 등 국가 및 지역을 대상으로 하며，각 지역의 관련 개인정보 보호 법령을 엄격히 준수합니다。이에는 다음이 포함되지만 이에 제한되지 않습니다：</p>
+                
+                <ul>
+                    <li>중국 본토：중화인민공화국 개인정보 보호법、중화인민공화국 네트워크 보안법、중화인민공화국 데이터 보안법；</li>
+                    <li>중국 홍콩：개인데이터（개인정보）조례（PDPO）；</li>
+                    <li>중국 대만：개인데이터 보호법（PDPA）；</li>
+                    <li>중국 마카오：개인데이터 보호법；</li>
+                    <li>유럽 및 미국：EU 일반 데이터 보호 규정（GDPR）、캘리포니아 주 소비자 개인정보법（CCPA/CPRA）、어린이 온라인 개인정보 보호법（COPPA）；</li>
+                    <li>일본：개인정보 보호법；</li>
+                    <li>한국：개인정보 보호법（KCPA）。</li>
+                </ul>
+                
+                <p>귀하가 당사의 제품 또는 서비스를 다운로드、설치、등록 또는 사용함으로써，귀하는 본 동의서의 모든 조항을 충분히 읽고、이해하고、동의한 것으로 간주됩니다。본 동의서에 동의하지 않는 경우，당사의 제품 또는 서비스를 사용하지 말아 주십시오。</p>
+            </div>
+            
+            <div class="section">
+                <h2>1. 적용 범위</h2>
+                <p>본 동의서는 당사가 제공하는 모든 제품 및 서비스에 적용되며，App、웹사이트、미니프로그램、클라이언트 등을 포함하고，귀하가 관련 제품 및 서비스를 사용하는 과정에서 생성되는 모든 개인정보 및 사용 행위를 대상으로 합니다。귀하가 어느 지역에 있든지，당사의 제품 또는 서비스를 사용하는 것은 본 동의서의 구속을 받으며，당사는 귀하의 지역의 법령에 따라 개인정보 보호에 관한 추가 준수 조치를 취합니다。</p>
+            </div>
+            
+            <div class="section">
+                <h2>2. 개인정보의 수집 및 사용</h2>
+                
+                <h3>（1）수집 원칙</h3>
+                <p>당사는「합법성、정당성、필요성、성실성」의 원칙을 따릅니다。본 App은 순수한 로컬 도구형 체크리스트 앱이므로，핵심 기능에 사용자 개인정보 수집이 필요하지 않습니다。따라서，당사는 귀하의 개인정보나 기기 정보를 수집、저장、전송하지 않으며，귀하가 능동적으로 생성한 데이터（촬영한 사진、생성한 체크리스트 등）만을 귀하의 로컬 기기에 저장합니다。</p>
+                
+                <h3>（2）수집 범위</h3>
+                <p>본 App은 순수한 로컬 앱으로，사용자 개인정보나 기기 정보를 수집하지 않으며，귀하의 능동적인 조작으로 생성된 데이터만을 귀하의 로컬 기기에 저장합니다。기능과 관련된 구체적인 로컬 저장 내용은 다음과 같습니다（어느 것도 클라우드 서버에 업로드되지 않음）：</p>
+                <ol>
+                    <li>사진 증거 관련 데이터：본 App의 카메라 기능을 통해 촬영된 사진은 귀하의 개인 출발 전 확인 사항（수도 및 전기 스위치 상태 등）의 증거로만 사용되며，촬영 과정은 오프라인으로 이루어지고，사진은 귀하의 로컬 기기에만 저장되며，업로드하거나 공유되지 않습니다；</li>
+                    <li>체크리스트 및 알림 관련 데이터：귀하가 생성한 출행 체크리스트、설정한 정기 알림 매개변수는 로컬 알림 알림 및 체크리스트 확인에만 사용되며，정보 수집 및 전송과 관련이 없습니다；</li>
+                    <li>로컬 저장 데이터：위의 모든 데이터（사진、체크리스트、알림 매개변수）는 귀하의 개인 모바일 기기의 로컬에만 저장되며，완전히 귀하가 자율적으로 제어하고，당사는 이러한 데이터에 접근、획득 또는 전송할 수 없습니다。</li>
+                </ol>
+                
+                <h3>（3）사용 목적</h3>
+                <p>본 App은 사용자 개인정보를 수집하지 않으며，귀하가 능동적으로 생성한 데이터만을 귀하의 로컬 기기에 저장하므로，「개인정보 사용」의 상황은 존재하지 않습니다。귀하가 로컬에 저장한 데이터는 귀하 본인이 본 App의 세 가지 핵심 기능을 사용하기 위해서만 사용됩니다：</p>
+                <ol>
+                    <li>사진 증거 기능：귀하가 촬영한 사진은 출발 후 출발 전 사항（수도와 전기가 꺼져 있는지 등）을 확인하기 위해 사용되며，로컬에서 귀하만이 보기、수정、삭제할 수 있습니다；</li>
+                    <li>알림 알림 기능：귀하가 설정한 정기 알림 매개변수는 본 App이 로컬에서 체크리스트 알림을 푸시하기 위해 사용되며，정보 전송과 관련이 없습니다；</li>
+                    <li>로컬 저장 기능：귀하의 사진、체크리스트 및 알림 매개변수를 안전하게 저장하여 다음번 App을 사용할 때 정상적으로 볼 수 있도록 하기 위해 사용되며，데이터는 귀하의 로컬 기기에만 저장됩니다；</li>
+                    <li>제품 및 서비스 안전 보장：로컬 데이터에 대한 보안 보호만 제공하여，로컬 데이터 손실、변조 위험을 방지하고，귀하의 로컬 데이터 안전을 보호합니다；</li>
+                    <li>각 지역의 법령 및 규제 요구사항 준수：개인정보 수집、전송과 관련이 없으므로，정보 공개 등 관련 의무를 이행할 필요가 없습니다。</li>
+                </ol>
+            </div>
+            
+            <div class="section">
+                <h2>3. 개인정보의 저장 및 보안</h2>
+                
+                <h3>（1）저장 장소</h3>
+                <p>본 App은 순수한 로컬 앱으로，모든 데이터（사진、체크리스트、알림 매개변수）는 귀하의 개인 모바일 기기의 로컬에만 저장되며，어떤 클라우드 서버에도 업로드되지 않으며，기기 간 또는 지역 간 데이터 전송을 수행하지 않습니다。구체적인 저장에 대한 설명은 다음과 같습니다：</p>
+                <ul>
+                    <li>모든 지역 사용자의 관련 데이터（사진、체크리스트、알림 매개변수）는 귀하 본인의 모바일 기기의 로컬에만 저장되며，어떤 제3자 서버나 당사 서버에도 저장되지 않으며，국경을 넘어 데이터 전송을 수행하지 않습니다；</li>
+                    <li>데이터 저장은 각 지역의 개인정보 법규 요구사항을 완전히 준수하며，귀하가 자율적으로 관리합니다。귀하는 App 조작을 통해 언제든지 로컬 데이터를 삭제할 수 있으며，당사의 승인이 필요하지 않습니다。</li>
+                </ul>
+                
+                <h3>（2）저장 기간</h3>
+                <p>당사는「최소 필요 기간」에 따라 귀하의 개인정보를 저장하며，사용 목적을 달성하는 데 필요한 최단 시간만 유지합니다。개인정보가 더 이상 필요하지 않을 때，당사는 합리적인 조치（삭제、익명화 처리 등）를 취하여 귀하의 개인정보를 완전히 삭제하거나 식별할 수 없도록 합니다。법령에 저장 기간에 대한 명확한 요구사항이 있는 경우，당사는 법령 요구사항을 엄격히 준수합니다。</p>
+                
+                <h3>（3）보안 조치</h3>
+                <p>당사는 각 지역의 규제 요구사항을 충족하는 로컬 보안 보호 조치를 취하여，귀하의 로컬 기기에 저장된 데이터의 안전을 보장하고，로컬 데이터 유출、변조、손실 등의 위험을 방지합니다：</p>
+                <ol>
+                    <li>기술적 조치：기기 시스템에 내장된 암호화 기술을 사용하여，귀하의 기기에 로컬로 저장된 사진、체크리스트 등 데이터의 안전을 보호하고，데이터에 대한 불법 접근을 방지합니다；</li>
+                    <li>관리적 조치：당사는 귀하의 어떤 로컬 데이터도 획득하거나 접근하지 않으며，어떤 직원도 귀하의 로컬 데이터에 접근할 수 없으며，데이터 접근 권한이 설정되지 않습니다；</li>
+                    <li>비상 대응：귀하의 로컬 데이터가 기기 고장、오작동 등 이유로 손실된 경우，당사는（데이터 획득을 포함하지 않는）복구를 시도하기 위한操作 가이드를 제공할 수 있습니다。로컬 데이터가 불법으로 변조된 경우，당사는 처리를 지원하기 위한 기술적 조언을 제공합니다。</li>
+                </ol>
+                <p>참고하시기 바랍니다，본 App은 어떤 네트워크 데이터 전송도 수행하지 않으며，모든 데이터는 귀하의 로컬 기기에만 저장되므로，데이터 안전은 주로 귀하의 기기 안전에 의존합니다。귀하는 기기를 적절히 보관하고，기기 잠금 화면 비밀번호 등 보안 보호 조치를 설정하여，기기 분실、도난 등 자체操作 부주의로 인한 로컬 데이터 유출을 피해 주십시오。</p>
+            </div>
+            
+            <div class="section">
+                <h2>4. 개인정보의 공개 및 공유</h2>
+                <p>본 App은 순수한 로컬 앱이므로，사용자 개인정보를 수집、저장、전송하지 않으며，귀하의 어떤 로컬 데이터도 획득하지 않습니다。따라서，어떤 제3자에게 개인정보 또는 로컬 데이터를 공개하거나 공유하는 상황은 존재하지 않습니다。구체적인 설명은 다음과 같습니다：</p>
+                <ol>
+                    <li>당사는 어떤 제3자 서비스 제공자와도 협력하지 않으며，어떤 제3자 SDK도 사용하지 않으므로，제3자와의 데이터 공유 상황이 존재하지 않습니다；</li>
+                    <li>법령 및 규제 요구사항을 준수할 때，당사는 귀하의 개인정보나 로컬 데이터를 보유하지 않으므로，执法기관、사법기관에 관련 정보를 공개할 필요가 없습니다；</li>
+                    <li>비상 상황에서，당사는 귀하의 로컬 데이터에 접근할 수 없으므로，데이터를 공개하여 관련 권익을 보호할 수 없습니다。귀하는 기기 조작을 통해 로컬 데이터 안전을 보호할 수 있습니다；</li>
+                    <li>귀하가 제3자에게 자신의 로컬 데이터를 공개한 경우（사진을 타인과 공유하는 등），관련 책임은 귀하 본인이 부담하며，당사와 무관합니다；</li>
+                    <li>당사는 개인을 식별할 수 있는 정보를 수집하지 않으므로，정보의 익명화 처리 관련操作이 존재하지 않습니다。</li>
+                </ol>
+                <p>EU 및 EEA 지역 사용자의 경우，당사는 GDPR 요구사항을 엄격히 준수하여，개인정보를 수집하거나 전송하지 않으며，어떤 제3자와도 데이터를 공유하지 않으며，GDPR 관련 준수 요구사항을 완전히 충족합니다。</p>
+            </div>
+            
+            <div class="section">
+                <h2>5. 사용자의 권리</h2>
+                <p>각 지역의 개인정보 법규 요구사항에 따라，본 App이 순수한 로컬이며，어떤 정보도 수집하지 않는 특징을 감안하여，귀하는 다음과 같은 로컬 데이터 관련 권리를 가지며，당사는 귀하에게 권리 행사를 위한 편리한 방법을 제공합니다：</p>
+                <ol>
+                    <li>접근 권리：귀하는 언제든지 본 App을 통해 로컬에 저장된 모든 데이터（사진、체크리스트）에 접근하여，관련 내용을 자유롭게 볼 권리가 있습니다；</li>
+                    <li>정정 권리：귀하가 로컬 체크리스트 내용에 오류를 발견하거나，사진을 교체할 필요가 있는 경우，App 조작을 통해 직접 관련 데이터를 정정하거나 교체할 권리가 있습니다；</li>
+                    <li>삭제 권리：귀하는 언제든지 App 조작을 통해，로컬에 저장된 사진、체크리스트 및 알림 매개변수를 삭제할 권리가 있습니다。삭제 후 데이터는 귀하의 기기에서 완전히 삭제되며，당사는 복구할 수 없습니다；</li>
+                    <li>동의 철회 권리：귀하는 언제든지 본 App이 카메라、로컬 저장、알림 기능을 사용하는 권한을 철회할 수 있습니다。권한을 철회하면，App은 관련 기능을 사용할 수 없지만，이미 저장된 로컬 데이터에는 영향을 주지 않습니다；</li>
+                    <li>데이터 이전 권리：관련 법규 요구사항（GDPR 등）에 따라，귀하는 기기에 내장된 기능을 통해，본 App이 로컬에 저장한 관련 데이터（사진、체크리스트）를 내보낼 권리가 있습니다。당사는 이操作을 방해하거나 제한하지 않습니다；</li>
+                    <li>반대 권리：본 App은 어떤 정보도 수집하지 않으며，어떤 마케팅 내용도 푸시하지 않으므로，귀하가 반대 권리를 행사할 필요가 없습니다；</li>
+                    <li>민원 제기 권리：당사의 서비스가 본 동의서 또는 관련 법규에 위반된다고 귀하가 생각하는 경우，당사에 민원을 제기하거나，귀하의 지역의 개인정보 감독 기관에 신고할 권리가 있습니다。</li>
+                </ol>
+                <p>귀하는 다음 방법을 통해 위 권리를 행사할 수 있으며，당사는 귀하의 신청을 받은 후，각 지역 법규에서 요구하는 기한 내에 신속히 처리하여 회신합니다：고객 지원 이메일：fz_young@163.com。</p>
+            </div>
+            
+            <div class="section">
+                <h2>6. 제3자 관련 설명</h2>
+                <p>본 App은 순수한 로컬 앱으로，제3자가 제공하는 링크、플러그인、SDK 등을 포함하지 않으며，어떤 제3자와도 협력하지 않으며，제3자 서비스 페이지로 리디렉션하지 않습니다。따라서，제3자에 의한 개인정보 처리 행위가 존재하지 않습니다。</p>
+            </div>
+            
+            <div class="section">
+                <h2>7. 동의서의 변경 및 업데이트</h2>
+                <p>당사는 App 기능 업데이트、업무 조정 또는 각 지역의 개인정보 법규 변경에 따라 본 동의서를 수시로 업데이트할 수 있습니다。업데이트된 동의서는 App 내 팝업을 통해 귀하에게 통지되며，귀하는 언제든지 App 내에서 최신 버전의 동의서를 확인할 수 있습니다。</p>
+                <p>귀하가 당사의 제품 또는 서비스 사용을 계속하면，변경된 동의서에 동의하는 것으로 간주됩니다；변경된 동의서에 동의하지 않는 경우，즉시 당사의 제품 또는 서비스 사용을 중단하고，계정을 취소해야 하며，당사는 본 동의서의 규정에 따라 귀하의 개인정보를 처리합니다。</p>
+            </div>
+            
+            <div class="section">
+                <h2>8. 미성년자 보호</h2>
+                <p>당사는 미성년자의 개인정보 보호를 매우 중시하며，각 지역의 미성년자 개인정보 보호 관련 법령（COPPA、GDPR의 아동 정보 보호 요구사항 등）을 엄격히 준수합니다。</p>
+                <p>귀하가 미성년자인 경우（중국 본토：만 18세 미만；EU：만 16세 미만；기타 지역은 현지 법규에 따라 정의），보호자의 동행 하에 당사의 제품 또는 서비스를 사용해야 합니다。보호자는 본 동의서를 주의 깊게 읽고，동의한 후에 미성년자에게 사용을 허용해야 합니다。본 App은 미성년자의 개인정보를 수집하지 않으며，미성년자가 사용할 때 촬영한 사진、생성한 체크리스트는 로컬 기기에만 저장됩니다。보호자는 미성년자의 로컬 데이터 관리를 지원할 수 있으며，관련 데이터를 삭제할 필요가 있는 경우，App 조작을 통해 직접 삭제할 수 있습니다。</p>
+            </div>
+            
+            <div class="section">
+                <h2>9. 적용 법률 및 분쟁 해결</h2>
+                
+                <h3>（1）적용 법률</h3>
+                <p>본 동의서의 성립、이행、해석 및 분쟁 해결은 귀하의 소재지의 개인정보 보호 법률이 적용됩니다。귀하의 지역의 법률이 본 동의서 조항과 충돌하는 경우，해당 지역의 법률이 우선합니다；본 동의서 조항이 해당 지역 법률의 요구사항을 커버하지 않는 경우，해당 지역 법률에 따라 적용합니다。</p>
+                
+                <h3>（2）분쟁 해결</h3>
+                <p>귀하와 당사 간에 본 동의서 이행、개인정보 보호 등과 관련된 분쟁이 발생한 경우，먼저 친선적인 협상을 통해 해결해야 합니다；협상이 성립하지 않는 경우，귀하는 소재지의 관할 법원에 소를 제기하거나，지역 개인정보 감독 기관에 신고할 수 있습니다。</p>
+            </div>
+            
+            <div class="section">
+                <h2>10. 연락처</h2>
+                <p>본 동의서에 대한 질문、민원、제안이 있거나，로컬 데이터 관련 권리를 행사할 필요가 있는 경우，다음 방법으로 당사에 연락하십시오：</p>
+                <p>- 고객 지원 이메일：fz_young@163.com</p>
+                <p>당사는 귀하의 메시지를 받은 후，신속히 처리하여 회신합니다。</p>
+            </div>
+            
+            <div class="section">
+                <h2>11. 기타</h2>
+                <p>본 동의서는 귀하가 동의한 날부터 효력이 발생하며，귀하가 당사의 제품 또는 서비스 사용을 중단하고，당사가 귀하의 개인정보를 삭제한 날까지 유효합니다。</p>
+                <p>본 동의서의 어느 조항이 무효하거나 집행 불가능하다고 선언된 경우에도，다른 조항의 효력에는 영향을 미치지 않으며，다른 조항은 계속 이행되어야 합니다。</p>
+                <p>離家檢查</p>
+                <p>업데이트 날짜：2026년 3월 2일 15:10:10</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 离家检查 - Leave Home Check</p>
+        </div>
+    </div>
+    
+    <script>
+        // 语言切换功能
+        function switchLanguage(lang) {
+            // 隐藏所有内容
+            document.querySelectorAll('.content').forEach(function(el) {
+                el.style.display = 'none';
+            });
+            
+            // 显示选中的语言内容
+            document.getElementById(lang).style.display = 'block';
+            
+            // 更新按钮状态
+            document.querySelectorAll('.language-selector button').forEach(function(btn) {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+        
+        // 自动检测设备语言
+        function detectLanguage() {
+            const userLang = navigator.language || navigator.userLanguage;
+            let langToUse = 'en'; // 默认英文
+            
+            if (userLang.toLowerCase() === 'zh-cn') {
+                // 简体中文
+                langToUse = 'zh-CN';
+            } else if (userLang.startsWith('zh-')) {
+                // 所有繁体（香港、台湾、澳门）
+                langToUse = 'zh-TW';
+            } else if (userLang.startsWith('ja')) {
+                // 日语
+                langToUse = 'ja';
+            } else if (userLang.startsWith('ko')) {
+                // 韩语
+                langToUse = 'ko';
+            } else {
+                // 默认英语
+                langToUse = 'en';
+            }
+            
+            // 切换到检测到的语言
+            const buttons = document.querySelectorAll('.language-selector button');
+            buttons.forEach(function(btn) {
+                if (btn.onclick.toString().includes(`switchLanguage('${langToUse}')`)) {
+                    btn.click();
+                }
+            });
+        }
+        
+        // 页面加载时自动检测语言
+        window.onload = detectLanguage;
+    </script>
+</body>
+</html>
